@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To Do List</title>
+
+    <!-- CSS -->
+     <link rel="stylesheet" href="CSS\style.css">
+
+     <!-- Tailwind CSS -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="">
+
+    <header class="text-center">
+        <h1 class="text-center font-bold text-2xl">My To Do List Application</h1>
+    </header>
+
+    <main class="px-[16px] py-[16px]">
+
+        <!-- Isi form -->
+        <form id="task-form" class="flex flex-col items-center">
+
+            <div class="flex justify-center mt-4">
+                <input type="text" id="task-input" placeholder="Add a new task" class="border rounded p-2 w-1/2"  >
+                <input type="date" id="date-input" placeholder="Add a new task" class="border rounded p-2 w-1/2">
+                <button type="button" onclick="validateForm();" class="ml-2 bg-blue-500 text-white rounded-[8px] p-2">Add To Do</button>
+            </div>
+        </form>
+
+        <!-- Button edit task -->
+        <section class="flex justify-between mt-5 mb-5 ">
+            <button id="filter-button" class="bg-yellow-300 text-white p-2 rounded-[8px]">Filter</button>
+            <button onclick="clearTasks();" class="bg-red-500 text-white p-2 rounded-[8px]">Delete All</button>
+        </section>
+
+        <!-- List of tasks -->
+         <section id="task-list" class="mt-4">
+            <!-- list -->
+            <div>
+                <p class="text-gray-700">No to do list add yet</p>
+            </div>
+
+         </section>
+    </main>
+
+    <br>
+    <footer class="text-center text-gray-500 mt-5">
+        <p>&copy; 2025 My To Do List</p>
+        <p>Created by IqlimannisaRZ</p>
+    </footer>
+    <!-- JS -->
+    <script src="JS\script.js" defer></script>
+
+</body>
+</html>
